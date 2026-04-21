@@ -1,0 +1,7 @@
+[project]
+name = "tmconstruction"
+version = "1.0.0"
+description = "Thendral City Developers Website"
+
+[project.scripts]
+app = "app:app"
