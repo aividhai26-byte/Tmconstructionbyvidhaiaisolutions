@@ -1,0 +1,271 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Thendral City Developers{% endblock %}
+
+{% block content %}
+<!-- Hero Section with Cinematic Storytelling -->
+<section class="hero-cinematic">
+    <div class="hero-full-image" style="background-image: url('{{ url_for('static', filename='images/home1.jpg') }}');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-story">
+                <h1 class="hero-main-title animate-fade-in">Creating Excellence</h1>
+                <p class="hero-quote animate-fade-in delay-1">"Quality construction that stands the test of time"</p>
+                <p class="hero-subtitle animate-fade-in delay-2">100+ projects completed with unmatched craftsmanship</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What We Do Section - Cinematic Design -->
+<section class="what-we-do-section">
+    <div class="what-we-do-bg" style="background-image: url('{{ url_for('static', filename='images/726c8f706f7eb8a148ea1c6d386a2a09.jpg') }}');">
+        <div class="what-we-do-overlay"></div>
+        <div class="container">
+            <div class="what-we-do-content">
+                <div class="what-we-do-header">
+                    <span class="what-we-do-label">OUR EXPERTISE</span>
+                    <h2 class="what-we-do-title">What We Do</h2>
+                    <p class="what-we-do-subtitle">Comprehensive construction solutions for residential and commercial projects</p>
+                </div>
+                
+                <div class="what-we-do-services">
+                    <div class="service-item">
+                        <div class="service-number">01</div>
+                        <div class="service-info">
+                            <h3>Residential Construction</h3>
+                            <p>Building quality homes that families love. From apartments to independent houses, we deliver excellence.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-number">02</div>
+                        <div class="service-info">
+                            <h3>Commercial Buildings</h3>
+                            <p>Modern commercial spaces designed for business success. Offices, retail spaces, and more.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-number">03</div>
+                        <div class="service-info">
+                            <h3>Industrial Projects</h3>
+                            <p>Specialized construction for industrial facilities. Warehouses, factories, and manufacturing plants.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="grid grid-3">
+            <div class="stat-item">
+                <div class="stat-number">12+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">750+</div>
+                <div class="stat-label">Skilled Workers</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Comprehensive construction services tailored to your needs</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/service1.jpg') }}" alt="Building Construction">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Building Construction</h3>
+                    <p class="card-text">Complete building construction from foundation to finishing with quality materials.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/ser2.jpg') }}" alt="Interior Design">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Interior Design</h3>
+                    <p class="card-text">Beautiful and functional interior spaces that match your vision and lifestyle.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/ser3.jpg') }}" alt="Renovation">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Renovation & Remodeling</h3>
+                    <p class="card-text">Transform your existing space with our expert renovation services.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-xl">
+            <a href="/services" class="btn btn-primary btn-lg">View All Services</a>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Preview Section -->
+<section class="section" style="background-color: var(--soft-grey);">
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <p>Explore our portfolio of completed and ongoing projects</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/ser4.jpg') }}" alt="Project 1">
+                    <div class="card-overlay">
+                        <a href="/projects" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">City Center Complex</h3>
+                    <p class="card-text">Commercial complex with modern amenities</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/18fa34f99556a5a1a2976b0977fbd41b.jpg') }}" alt="Project 2">
+                    <div class="card-overlay">
+                        <a href="/projects" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Green Valley Apartments</h3>
+                    <p class="card-text">Residential apartments with eco-friendly design</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/477593fdb78a813aafccb3d1cedaa0df.jpg') }}" alt="Project 3">
+                    <div class="card-overlay">
+                        <a href="/projects" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Industrial Warehouse</h3>
+                    <p class="card-text">State-of-the-art warehouse facility</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-xl">
+            <a href="/projects" class="btn btn-primary btn-lg">View All Projects</a>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>What Our Clients Say</h2>
+            <p>Trusted by businesses and families across the region</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"Thendral City Developers delivered our commercial complex on time and with exceptional quality. Their attention to detail is remarkable."</div>
+                    <div class="testimonial-author">
+                        <strong>Rajesh Kumar</strong>
+                        <br>
+                        <span>CEO, Tech Solutions</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"We hired them for our home renovation and couldn't be happier. Professional team, transparent pricing, and excellent workmanship."</div>
+                    <div class="testimonial-author">
+                        <strong>Priya Sharma</strong>
+                        <br>
+                        <span>Homeowner</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-text">"Their industrial warehouse construction was completed ahead of schedule. Highly recommend for any commercial project."</div>
+                    <div class="testimonial-author">
+                        <strong>Arun Patel</strong>
+                        <br>
+                        <span>Managing Director, Logistics Co</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- News Section -->
+<section class="section" style="background-color: var(--soft-grey);">
+    <div class="container">
+        <div class="section-title">
+            <h2>Latest News & Updates</h2>
+            <p>Stay updated with our latest projects and company news</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/480251f2e693416b4dc99b5b3ea6e699.jpg') }}" alt="News 1">
+                </div>
+                <div class="card-content">
+                    <span class="card-badge" style="margin-bottom: 0.5rem; display: inline-block;">Project Update</span>
+                    <h3 class="card-title">City Center Complex Reaches Final Phase</h3>
+                    <p class="card-text">Our flagship project enters the final construction phase with completion expected next month.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/67bbbf9ab8d77c30227b9dd81d69eb74.jpg') }}" alt="News 2">
+                </div>
+                <div class="card-content">
+                    <span class="card-badge" style="margin-bottom: 0.5rem; display: inline-block;">Company News</span>
+                    <h3 class="card-title">Thendral City Developers Wins Excellence Award</h3>
+                    <p class="card-text">Recognized for outstanding contribution to sustainable construction practices in the region.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/7243a6b06f78c4fcae7eea862cca65e5.jpg') }}" alt="News 3">
+                </div>
+                <div class="card-content">
+                    <span class="card-badge" style="margin-bottom: 0.5rem; display: inline-block;">New Project</span>
+                    <h3 class="card-title">Green Valley Residential Project Launched</h3>
+                    <p class="card-text">New eco-friendly residential project announced with modern amenities and sustainable design.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-xl">
+            <a href="/news" class="btn btn-secondary btn-lg">View All News</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section" style="background-color: var(--primary-green); color: var(--clean-white);">
+    <div class="container text-center">
+        <h2 style="color: var(--clean-white); margin-bottom: var(--spacing-md);">Ready to Start Your Project?</h2>
+        <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: var(--spacing-xl); max-width: 600px; margin-left: auto; margin-right: auto;">Contact us today to discuss your construction needs. Our team is ready to bring your vision to life.</p>
+        <a href="/contact" class="btn btn-lg btn-cta">Get Free Consultation</a>
+    </div>
+</section>
+
+{% endblock %}
